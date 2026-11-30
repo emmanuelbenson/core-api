@@ -1,0 +1,31 @@
+<?php
+
+/* Module directory name => owning PostgreSQL schema. Generated list; keep in sync with src/Modules. */
+return [
+    'Identity' => 'identity',
+    'Vendor' => 'vendor',
+    'Catalogue' => 'catalogue',
+    'ServiceBooking' => 'services',
+    'Inventory' => 'inventory',
+    'Search' => 'search',
+    'Checkout' => 'checkout',
+    'Orders' => 'orders',
+    'Payments' => 'payments',
+    'Ledger' => 'ledger',
+    'Tax' => 'tax',
+    'Shipping' => 'shipping',
+    'Returns' => 'returns',
+    'Promotions' => 'promotions',
+    'Notifications' => 'notifications',
+    'Media' => 'media',
+    'Reviews' => 'reviews',
+    'Referrals' => 'referrals',
+    'Wishlist' => 'wishlist',
+    'Risk' => 'risk',
+    'Support' => 'support',
+    'Reporting' => 'reporting',
+    'MarketConfig' => 'config',
+    'Audit' => 'audit',
+    'Fx' => 'fx',
+    'Privacy' => 'privacy',
+];
